@@ -53,7 +53,7 @@ Output for test case 2: 34 567 A1B2C3
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T17:05:59.586Z  
+**Submitted:** 2026-11-29T17:06:06.790Z  
 
 ```py
 t = int(input())

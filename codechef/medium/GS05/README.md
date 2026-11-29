@@ -32,7 +32,7 @@ abcde
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-28T14:41:37.006Z  
+**Submitted:** 2026-11-29T17:00:45.709Z  
 
 ```py
 N = int(input())

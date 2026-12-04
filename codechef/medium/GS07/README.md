@@ -4,31 +4,16 @@
 
 ## Problem
 
-### How to accept multiple inputs in a line
+### How to accept multiple integers on separate lines
 
-Sometimes we have to accept multiple inputs in a single line.
+Let's make this a little bit more complicated.
 
-The way to accept multiple integers in a single line is to use the  **split**  and  **map**  function.
+You need to write a program which does the following
 
-- split function breaks the input based on the separator - by default, it splits inputs separated by spaces in a single line into different inputs which you can assign to different variables
-- map function converts each input into the defined datatype
-
-The syntax for the same is as follows -
-
-```
-a, b, c = map(int, input().split())   # assigns integer input values to variables a, b and c
-
-# In this code, we take input using input(), then split it using input().split().
-# Once the input is split, we convert each value into a integer using map.
-
-```
-
-### Task
-
-Now lets try and solve the following
-
-- Accept 3 space separated integers given in a line into 3 variables - $A$, $B$ and $C$
-- Print them out to a single line on the console
+- Accepts $2$ integers as input in 1st line as the variables $A$, $B$
+- Accepts $3$ integers as input in the 2nd line as the variables $C$, $D$ and $E$
+- Accepts $4$ integers as input in the 3rd line as the variables $F$, $G$, $H$ and $I$
+- Prints out $9$ integers as output in a single line to the console
 
 Code the solution in the IDE and then click  **Submit**  to continue.
 
@@ -37,11 +22,13 @@ Input
 Output
 
 ```
-1 2 3
+1 2
+3 4 5
+6 7 8 9
 ```
 
 ```
-1 2 3
+1 2 3 4 5 6 7 8 9
 ```
 
 ### Sample 2:
@@ -49,11 +36,13 @@ Input
 Output
 
 ```
-1 23 456
+12 34
+567 789 101112
+13 14 15 16
 ```
 
 ```
-1 23 456
+12 34 567 789 101112 13 14 15 16
 ```
 
 ## Solution
@@ -61,13 +50,15 @@ Output
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T15:37:25.050Z  
+**Submitted:** 2026-12-04T15:37:34.429Z  
 
 ```py
-# Replace the underscores with the correct value
+# Update the '_' in the code below
 
-A, B, C = map(int, input().split())
-print(A, B, C)
+A, B = map(int,input().split())
+C, D, E = map(int, input().split())
+F, G, H, I = map(int,input().split())
+print(A, B, C, D, E, F, G, H, I)
 ```
 
 ---

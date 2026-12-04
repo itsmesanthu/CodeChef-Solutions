@@ -61,7 +61,7 @@ Output
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-28T14:37:48.867Z  
+**Submitted:** 2026-12-04T15:37:06.642Z  
 
 ```py
 # Replace the underscores with the correct value

@@ -4,39 +4,56 @@
 
 ## Problem
 
-_Description not available._
+### Review syntax usage
+
+Let us cover the 'conditional statements' syntax required for solving beginner's programming problems.
+
+### Task
+
+Write a program which does the following
+
+- Accepts the count of test cases - $t$ Each test case has one integer $N$
+- Output the following for each test case If input is less than or equal to $100$, output 'Good' If input is greater than 100 but less than or equal to $200$, output 'Better' If the input is greater than 200, output 'Best'
+### Sample 1:
+Input
+Output
+
+```
+3
+100
+200
+201
+```
+
+```
+Good
+Better
+Best
+```
 
 ## Solution
 
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T17:09:17.068Z  
+**Submitted:** 2026-12-06T17:10:45.934Z  
 
 ```py
-#Click on 'Submit' to first see the results
-#Click on 'Next to continue'
+# Update the blanks in the code below
 
-# if, else statement and indentation
-a = 13
-b = 15
-if a >= b:
-    #do not forget the indentation!!!
-    print(a, 'is greater than or equal to', b)        
-else:
-    #do not forget the indentation!!!
-    print(a, 'is lesser than', b)
-
-# lets add the elif statement
-a = 14
-b = 14
-if a > b:
-    print(a, 'is greater than', b)
-elif a == b:
-    print(a, 'is equal to', b)
-else:
-    print(a, 'is lesser than', b)
-
+t = int(input())
+for i in range(t):
+    #Accept 1 integer as input.
+    N = int(input())            
+    #1st condition in the problem
+    if N<=100:              
+        print('Good')
+    #2nd condition in the problem
+    elif N>100 and N<=200: 
+        print('Better')
+    #3rd condition in the problem
+    else:                   
+        print('Best')
 ```
 
 ---

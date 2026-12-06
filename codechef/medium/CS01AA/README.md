@@ -53,7 +53,7 @@ Even
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T17:11:46.189Z  
+**Submitted:** 2026-12-06T17:12:59.107Z  
 
 ```py
 # Update the '_' below to solve the problem

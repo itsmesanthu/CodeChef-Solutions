@@ -1,22 +1,15 @@
-#Click on 'Submit' to first see the results
-#Click on 'Next to continue'
+# Update the blanks in the code below
 
-# if, else statement and indentation
-a = 13
-b = 15
-if a >= b:
-    #do not forget the indentation!!!
-    print(a, 'is greater than or equal to', b)        
-else:
-    #do not forget the indentation!!!
-    print(a, 'is lesser than', b)
-
-# lets add the elif statement
-a = 14
-b = 14
-if a > b:
-    print(a, 'is greater than', b)
-elif a == b:
-    print(a, 'is equal to', b)
-else:
-    print(a, 'is lesser than', b)
+t = int(input())
+for i in range(t):
+    #Accept 1 integer as input.
+    N = int(input())            
+    #1st condition in the problem
+    if N<=100:              
+        print('Good')
+    #2nd condition in the problem
+    elif N>100 and N<=200: 
+        print('Better')
+    #3rd condition in the problem
+    else:                   
+        print('Best')

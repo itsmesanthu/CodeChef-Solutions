@@ -47,7 +47,7 @@ N is divisible by neither A nor B
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T17:23:55.610Z  
+**Submitted:** 2026-12-07T15:40:29.877Z  
 
 ```py
 # Update the '_' in the code below to solve the problem

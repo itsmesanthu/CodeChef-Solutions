@@ -43,7 +43,7 @@ Output
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T17:18:47.886Z  
+**Submitted:** 2026-12-08T16:28:24.883Z  
 
 ```py
 # Update the code below to solve the problem

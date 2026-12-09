@@ -52,7 +52,7 @@ PASS
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:30:25.526Z  
+**Submitted:** 2026-12-09T15:31:13.561Z  
 
 ```py
 # The code below is incorrect. Debug this code to solve this problem
@@ -62,7 +62,7 @@ for i in range(t):
     A, B, C = map(int,input().split())
     total_score = A + B + C
     minimum_score = min(A,B,C)
-    if total_score>100 and minimum_score>10:
+    if total_score>=100 and minimum_score>=10:
         print('PASS')
     else:
         print('FAIL')

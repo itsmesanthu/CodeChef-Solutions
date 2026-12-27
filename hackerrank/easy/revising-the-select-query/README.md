@@ -25,7 +25,7 @@ The **CITY** table is described as follows:
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-18T13:32:35.974Z  
+**Submitted:** 2026-12-27T03:47:35.532Z  
 
 ```sql
 SELECT * from city where  population > 100000 and CountryCode='usa';
